@@ -1,0 +1,40 @@
+{
+  "generator": {
+    "name": "mottainai-review-pages",
+    "version": "1.0.0"
+  },
+  "pullRequest": {
+    "baseRef": "main",
+    "baseSha": "d869abd45f8ca8d01a869ec362749b5122d0bf6d",
+    "draft": false,
+    "headRef": "dependabot/github_actions/actions/setup-node-7.2.0",
+    "headSha": "562f7624edc047248d5d6ea66498c2c3ef0252b6",
+    "number": 1016,
+    "title": "chore(deps): bump actions/setup-node from 7.0.0 to 7.2.0"
+  },
+  "repository": {
+    "fullName": "yohn-jp/mottainai",
+    "name": "mottainai",
+    "owner": "yohn-jp"
+  },
+  "resources": {
+    "checks": "checks.json",
+    "diff": "diff.json",
+    "html": "index.html",
+    "issue": "issue.json",
+    "ocr": "ocr.json"
+  },
+  "revision": {
+    "id": "562f7624edc047248d5d6ea66498c2c3ef0252b6",
+    "immutable": true,
+    "shortId": "562f7624edc0"
+  },
+  "schemaVersion": "mottainai.review-pages.manifest/v1",
+  "volatile": {
+    "fields": [
+      "volatile.generatedAt",
+      "checks.checkRuns"
+    ],
+    "generatedAt": "2026-12-06T03:22:23.309Z"
+  }
+}
