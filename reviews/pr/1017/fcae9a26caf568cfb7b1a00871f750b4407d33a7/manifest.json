@@ -1,0 +1,40 @@
+{
+  "generator": {
+    "name": "mottainai-review-pages",
+    "version": "1.0.0"
+  },
+  "pullRequest": {
+    "baseRef": "main",
+    "baseSha": "d869abd45f8ca8d01a869ec362749b5122d0bf6d",
+    "draft": false,
+    "headRef": "dependabot/github_actions/oras-project/setup-oras-2.0.5",
+    "headSha": "fcae9a26caf568cfb7b1a00871f750b4407d33a7",
+    "number": 1017,
+    "title": "chore(deps): bump oras-project/setup-oras from 2.0.1 to 2.0.5"
+  },
+  "repository": {
+    "fullName": "yohn-jp/mottainai",
+    "name": "mottainai",
+    "owner": "yohn-jp"
+  },
+  "resources": {
+    "checks": "checks.json",
+    "diff": "diff.json",
+    "html": "index.html",
+    "issue": "issue.json",
+    "ocr": "ocr.json"
+  },
+  "revision": {
+    "id": "fcae9a26caf568cfb7b1a00871f750b4407d33a7",
+    "immutable": true,
+    "shortId": "fcae9a26caf5"
+  },
+  "schemaVersion": "mottainai.review-pages.manifest/v1",
+  "volatile": {
+    "fields": [
+      "volatile.generatedAt",
+      "checks.checkRuns"
+    ],
+    "generatedAt": "2026-12-27T03:22:35.898Z"
+  }
+}
